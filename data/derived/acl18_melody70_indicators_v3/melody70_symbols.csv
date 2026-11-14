@@ -1,0 +1,71 @@
+symbol,sector,company
+AAPL,Consumer Goods,Apple Inc.
+ABB,Industrial Goods,ABB Ltd
+ABBV,Healthcare,AbbVie Inc.
+AEP,Utilities,American Electric Power Inc.
+AMGN,Healthcare,Amgen Inc.
+BA,Industrial Goods,The Boeing Company
+BAC,Financial,Bank of America
+BBL,Basic Materials,BHP Billiton plc
+BCH,Financial,Banco de Chile
+BHP,Basic Materials,BHP Billiton Limited
+BP,Basic Materials,BP p.l.c.
+BRK-A,Financial,Berkshire Hathaway Inc.
+BSAC,Financial,Banco Santander-Chile
+BUD,Consumer Goods,Anheuser-Busch InBev SA/NV Company
+C,Financial,Citigroup Inc.
+CAT,Industrial Goods,Caterpillar Inc.
+CELG,Healthcare,Celgene Corporation
+CHL,Technology,China Mobile Limited
+CSCO,Technology,Cisco Systems Inc.
+CVX,Basic Materials,Chevron Corporation
+D,Utilities,Dominion Energy Inc.
+DHR,Industrial Goods,Danaher Corporation
+DUK,Utilities,Duke Energy Corporation
+EXC,Utilities,Exelon Corporation
+FB,Technology,Facebook Inc.
+GD,Industrial Goods,General Dynamics Corporation
+GE,Industrial Goods,General Electric Company
+GOOG,Technology,Alphabet Inc.
+HON,Industrial Goods,Honeywell International Inc.
+HSBC,Financial,HSBC Holdings plc
+INTC,Technology,Intel Corporation
+JNJ,Healthcare,Johnson & Johnson
+JPM,Financial,JPMorgan Chase & Co.
+KO,Consumer Goods,The Coca-Cola Company
+LMT,Industrial Goods,Lockheed Martin Corporation
+MA,Financial,Mastercard Incorporated
+MDT,Healthcare,Medtronic plc
+MMM,Industrial Goods,3M Company
+MO,Consumer Goods,Altria Group Inc.
+MRK,Healthcare,Merck & Co.
+MSFT,Technology,Microsoft Corporation
+NEE,Utilities,NextEra Energy Inc.
+NGG,Utilities,National Grid plc
+NVS,Healthcare,Novartis AG
+ORCL,Technology,Oracle Corporation
+PCG,Utilities,PG&E Corporation
+PEP,Consumer Goods,Pepsico Inc.
+PFE,Healthcare,Pfizer Inc.
+PG,Consumer Goods,The Procter & Gamble
+PM,Consumer Goods,Philip Morris International
+PPL,Utilities,PPL Corporation
+PTR,Basic Materials,PetroChina Company Limited
+RDS-B,Basic Materials,Royal Dutch Shell
+SLB,Basic Materials,Schlumberger Limited
+SNP,Basic Materials,China Petroleum & Corporation
+SNY,Healthcare,Sanofi
+SO,Utilities,The Southern Company
+SRE,Utilities,Sempra Energy
+T,Technology,AT&T Inc.
+TM,Consumer Goods,Toyota Motor Corporation
+TOT,Basic Materials,TOTAL S.A.
+TSM,Technology,Taiwan Semiconductor Manufacturing Company Limited
+UL,Consumer Goods,Unilever PLC
+UN,Consumer Goods,Unilever N.V.
+UNH,Healthcare,UnitedHealth Group Incorporated
+UTX,Industrial Goods,United Technologies Corporation
+V,Financial,Visa Inc.
+VZ,Technology,Verizon Communications Inc.
+WFC,Financial,Wells Fargo & Co.
+XOM,Basic Materials,Exxon Mobil Corporation
